@@ -1,0 +1,2 @@
+- kokottenanikakuno
+- wakaran
