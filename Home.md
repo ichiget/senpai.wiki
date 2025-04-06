@@ -1,4 +1,4 @@
-# Welcome to the senpai wiki!
+# Welcome to the さくしゃ wiki!
 
 
 このwikiはさくしゃによるさくしゃと誰かのためのモノです。
