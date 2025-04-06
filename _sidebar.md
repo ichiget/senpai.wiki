@@ -15,7 +15,7 @@
 
 ## 同人誌
 - [[Welcome to my world]]
-- [[break-period]]
+- [[break period]]
 - [[隣に誰かいてほしいけど何もない時の話]]
 - [[偽卒業制作「別れ」]]
 - [[4p本]]
