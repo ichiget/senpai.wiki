@@ -3,7 +3,6 @@
 ## top
 
 - [さくしゃとは](https://github.com/ichiget/senpai/wiki/%E3%81%95%E3%81%8F%E3%81%97%E3%82%83)
-- [[活動記録]]
 
 # 作品群
 
