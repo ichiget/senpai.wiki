@@ -1,2 +1,1 @@
-- kokottenanikakuno
-- wakaran
+[[Home]] ←トップへ戻るボタン
