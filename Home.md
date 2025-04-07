@@ -1,5 +1,5 @@
 # Welcome to the さくしゃ wiki!
-
+![トップ](https://github.com/ichiget/senpai/blob/f836357247d980e5ae8a0cfc325eca3cb424b929/3948wiki.png)  
 このwikiはさくしゃによるさくしゃと誰かのためのモノです。
 
 [更新履歴(commit)](https://github.com/ichiget/senpai/wiki/_history)
